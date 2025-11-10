@@ -1,0 +1,22 @@
+export const TIMEZONES = [
+  { label: "Argentina Standard Time", value: "America/Argentina/Buenos_Aires" },
+  { label: "Australian Eastern Time", value: "Australia/Sydney" },
+  { label: "Bangladesh Standard Time", value: "Asia/Dhaka" },
+  { label: "Brasilia Time", value: "America/Sao_Paulo" },
+  { label: "Central European Time", value: "Europe/Berlin" },
+  { label: "Central Time (US & Canada)", value: "America/Chicago" },
+  { label: "China Standard Time", value: "Asia/Shanghai" },
+  { label: "Eastern European Time", value: "Europe/Athens" },
+  { label: "Eastern Time (US & Canada)", value: "America/New_York" },
+  { label: "Gulf Standard Time", value: "Asia/Dubai" },
+  { label: "Greenwich Mean Time", value: "Europe/London" },
+  { label: "India Standard Time", value: "Asia/Kolkata" },
+  { label: "Japan Standard Time", value: "Asia/Tokyo" },
+  { label: "Korea Standard Time", value: "Asia/Seoul" },
+  { label: "Moscow Standard Time", value: "Europe/Moscow" },
+  { label: "Mountain Time (US & Canada)", value: "America/Denver" },
+  { label: "New Zealand Standard Time", value: "Pacific/Auckland" },
+  { label: "Pacific Time (US & Canada)", value: "America/Los_Angeles" },
+  { label: "Pakistan Standard Time", value: "Asia/Karachi" },
+  { label: "Thailand Standard Time", value: "Asia/Bangkok" }
+];
