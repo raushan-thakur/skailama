@@ -2,8 +2,8 @@ const express = require("express");
 const morgan = require("morgan");
 const cors = require("cors");
 const dotenv = require("dotenv");
-const connectDB = require("./config/db");
-const routes = require("./routes/routes");
+const connectDB = require("./src/config/db");
+const routes = require("./src/routes/routes");
 
 dotenv.config();
 
